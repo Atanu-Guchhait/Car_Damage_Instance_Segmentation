@@ -1,0 +1,14 @@
+path: /content/drive/MyDrive/Car_Damage_Instance_Segmentation
+train: train/images
+val: valid/images
+test: test/images
+
+nc: 1
+names: ['Car-Damage']
+
+roboflow:
+  workspace: atanu-rrhsm
+  project: car-damage-detection-ha5mm-mldqm
+  version: 1
+  license: Public Domain
+  url: https://universe.roboflow.com/atanu-rrhsm/car-damage-detection-ha5mm-mldqm/dataset/1
